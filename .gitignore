@@ -1,0 +1,34 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Временные файлы Python
+__pycache__/
+*.pyc
+
+# Секреты и настройки
+.env
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Airflow
+airflow_home/
+
+# Логи
+logs/
+*.log
+
+# Тестирование
+.pytest_cache/
+.coverage
+
+# Настройки IDE
+.vscode/
+.idea/
+
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
