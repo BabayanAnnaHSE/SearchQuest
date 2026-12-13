@@ -21,4 +21,21 @@ candidate:
 
 quality_gate:
   min_macro_f1: 0.75
-  
+
+char_candidate:
+  model: logistic_regression
+  analyzer: char_wb
+  ngram_range: [3, 5]
+  C: 1.0
+  max_iter: 1000
+
+combined_candidate:
+  model: logistic_regression
+  word_ngram_range: [1, 2]
+  char_ngram_range: [3, 5]
+  C: 1.0
+  max_iter: 1000
+
+mlflow:
+  experiment_name: SearchQuest
+  tracking_uri: http://127.0.0.1:5000  
