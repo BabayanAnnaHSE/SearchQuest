@@ -1,0 +1,361 @@
+﻿id,scenario_id,answer,label
+GEN01-correct-1,GEN01,"Запишу телефон штаба, проверю заряд, канал в трех метрах и связь через 250 м",correct
+GEN01-correct-2,GEN01,"Номер штаба, батарея рации, проверка канала на 3 м и запрос связи на 250 м",correct
+GEN01-correct-3,GEN01,"Проверю канал с трех метров, заряд, сохраню номер штаба и проверю связь через 250 метров",correct
+GEN01-correct-4,GEN01,"Телефон штаба записан, заряд проверен, канал проверен на 3 метрах, на 250 метрах запрошу связь",correct
+GEN01-partial-1,GEN01,Проверю заряд рации,partial
+GEN01-partial-2,GEN01,Запишу номер штаба и проверю батарею,partial
+GEN01-partial-3,GEN01,Проверю канал с трех метров,partial
+GEN01-partial-4,GEN01,Запрошу проверку связи через 250 м,partial
+GEN01-incorrect-1,GEN01,Рацию проверять не нужно,incorrect
+GEN01-incorrect-2,GEN01,"Достаточно включить телефон, рацию не беру",incorrect
+GEN01-incorrect-3,GEN01,Связь проверю только после возвращения,incorrect
+GEN01-incorrect-4,GEN01,Канал выберу произвольно и не проверю,incorrect
+GEN02-correct-1,GEN02,"Вертикально в 10–15 см от рта, говорить через 2–3 секунды после нажатия",correct
+GEN02-correct-2,GEN02,"Рация прямо, в десяти-пятнадцати сантиметрах, после кнопки подождать две-три секунды",correct
+GEN02-correct-3,GEN02,"Антенна вертикально, расстояние 10-15 см, пауза 2-3 сек",correct
+GEN02-correct-4,GEN02,"Держу вертикально на 10–15 см, нажимаю передачу и жду 2–3 с",correct
+GEN02-partial-1,GEN02,Вертикально,partial
+GEN02-partial-2,GEN02,Подожду две секунды после нажатия,partial
+GEN02-partial-3,GEN02,Держу на расстоянии 10 см от рта,partial
+GEN02-partial-4,GEN02,Антенна вверх и пауза 3 секунды,partial
+GEN02-incorrect-1,GEN02,"Говорить сразу после нажатия, рацию положить горизонтально",incorrect
+GEN02-incorrect-2,GEN02,Прижать к губам и говорить немедленно,incorrect
+GEN02-incorrect-3,GEN02,Держать антенну вниз,incorrect
+GEN02-incorrect-4,GEN02,Говорить до нажатия кнопки,incorrect
+GEN03-correct-1,GEN03,"Все стоят или выравниваются, перемещается только старший",correct
+GEN03-correct-2,GEN03,"Остановить цепь, ходить по ней может лишь старший",correct
+GEN03-correct-3,GEN03,"Участники прекращают движение, старший может пройти вдоль цепи",correct
+GEN03-correct-4,GEN03,"Стоим на месте либо ровняем цепь, двигаться по ней разрешено старшему",correct
+GEN03-partial-1,GEN03,Все останавливаются,partial
+GEN03-partial-2,GEN03,Только старший может идти вдоль цепи,partial
+GEN03-partial-3,GEN03,Выравниваемся,partial
+GEN03-partial-4,GEN03,Не продолжаем прочес,partial
+GEN03-incorrect-1,GEN03,Все идут дальше,incorrect
+GEN03-incorrect-2,GEN03,Каждый подходит к старшему,incorrect
+GEN03-incorrect-3,GEN03,Разбегаемся проверять участок,incorrect
+GEN03-incorrect-4,GEN03,Продолжаем движение цепью,incorrect
+GEN04-correct-1,GEN04,"Литр воды каждому, одна аптечка минимум и человек умеющий ей пользоваться",correct
+GEN04-correct-2,GEN04,"У каждого не менее 1 л, в группе аптечка и умеющий ее применять",correct
+GEN04-correct-3,GEN04,"Минимум литр на человека, хотя бы одна аптечка и знающий как пользоваться",correct
+GEN04-correct-4,GEN04,"По литру воды, минимум одна аптечка на группу, есть обученный пользователь",correct
+GEN04-partial-1,GEN04,По литру воды каждому,partial
+GEN04-partial-2,GEN04,Одна аптечка,partial
+GEN04-partial-3,GEN04,Аптечка и человек умеющий применять,partial
+GEN04-partial-4,GEN04,Литр воды и аптечка,partial
+GEN04-incorrect-1,GEN04,Вода и аптечка не нужны,incorrect
+GEN04-incorrect-2,GEN04,Пол-литра на всю группу,incorrect
+GEN04-incorrect-3,GEN04,"Аптечку оставляем в штабе, воду не берем",incorrect
+GEN04-incorrect-4,GEN04,Достаточно стакана воды и не нужна аптечка,incorrect
+GEN05-correct-1,GEN05,Сразу подать заявление в полицию и сообщить в ЛизаАлерт,correct
+GEN05-correct-2,GEN05,Немедленно обратиться в полицию и оставить заявку в отряд,correct
+GEN05-correct-3,GEN05,"Не ждать, звонить в полицию и на горячую линию ЛизаАлерт",correct
+GEN05-correct-4,GEN05,В тот же момент заявление в полицию и сообщение поисковому отряду,correct
+GEN05-partial-1,GEN05,Сразу в полицию,partial
+GEN05-partial-2,GEN05,Позвонить в ЛизаАлерт,partial
+GEN05-partial-3,GEN05,Подать заявление,partial
+GEN05-partial-4,GEN05,Сообщить отряду о пропаже,partial
+GEN05-incorrect-1,GEN05,Ждать трое суток,incorrect
+GEN05-incorrect-2,GEN05,Никуда не обращаться,incorrect
+GEN05-incorrect-3,GEN05,Сначала неделю ждать дома,incorrect
+GEN05-incorrect-4,GEN05,Обращаться только через месяц,incorrect
+GEN06-correct-1,GEN06,"Останусь рядом, вызову полицию или 112, не уведу, если можно свяжусь с родителями",correct
+GEN06-correct-2,GEN06,"Не менять место, быть рядом, позвонить 112 и при возможности родителям",correct
+GEN06-correct-3,GEN06,"Ждать с ребенком на месте, сообщить полиции, попытаться найти контакт родителей",correct
+GEN06-correct-4,GEN06,"Рядом на месте, звонок 112, по возможности звонок родителям, никуда не веду",correct
+GEN06-partial-1,GEN06,Позвоню 112,partial
+GEN06-partial-2,GEN06,Останусь рядом,partial
+GEN06-partial-3,GEN06,Попробую связаться с родителями,partial
+GEN06-partial-4,GEN06,Не уведу ребенка с места,partial
+GEN06-incorrect-1,GEN06,Увезу ребенка домой без сообщения,incorrect
+GEN06-incorrect-2,GEN06,Отправлю одного искать родителей,incorrect
+GEN06-incorrect-3,GEN06,Оставлю его одного,incorrect
+GEN06-incorrect-4,GEN06,Посажу в такси и уйду,incorrect
+GEN07-correct-1,GEN07,"Позвоню 112, выполню указания, останусь на месте, сохраню тепло и отвечу шумом на шум",correct
+GEN07-correct-2,GEN07,"Вызову спасателей по 112, не уйду, утеплюсь и подам звуковой ответ, буду слушать рекомендации",correct
+GEN07-correct-3,GEN07,"112, следовать спасателям, ждать на месте в тепле и отвечать на звуки",correct
+GEN07-correct-4,GEN07,"Свяжусь с 112 и буду выполнять их указания, останусь там, согреюсь и отвечу шумом",correct
+GEN07-partial-1,GEN07,Позвоню 112,partial
+GEN07-partial-2,GEN07,Останусь на месте,partial
+GEN07-partial-3,GEN07,Сохраню тепло и подам сигнал,partial
+GEN07-partial-4,GEN07,Буду выполнять рекомендации спасателей,partial
+GEN07-incorrect-1,GEN07,Уйду глубже в лес,incorrect
+GEN07-incorrect-2,GEN07,Отключу связь и пойду наугад,incorrect
+GEN07-incorrect-3,GEN07,"Не буду отвечать на шум, пойду дальше",incorrect
+GEN07-incorrect-4,GEN07,Пойду к случайному водоему,incorrect
+GEN08-correct-1,GEN08,"Сообщить куда и когда вернусь, взять заряженный телефон и пауэрбанк",correct
+GEN08-correct-2,GEN08,"Назову лес и срок возвращения, возьму полный заряд телефона и внешний аккумулятор",correct
+GEN08-correct-3,GEN08,"Близким маршрут в лес и время возвращения, с собой заряженный мобильный и powerbank",correct
+GEN08-correct-4,GEN08,"Скажу в какой лес и когда домой, телефон заряжу и возьму пауэрбанк",correct
+GEN08-partial-1,GEN08,Возьму заряженный телефон,partial
+GEN08-partial-2,GEN08,Скажу когда вернусь,partial
+GEN08-partial-3,GEN08,Возьму пауэрбанк и телефон,partial
+GEN08-partial-4,GEN08,Сообщу какой лес,partial
+GEN08-incorrect-1,GEN08,"Никому не скажу, телефон оставлю",incorrect
+GEN08-incorrect-2,GEN08,Возьму разряженный телефон без зарядки и не предупрежу,incorrect
+GEN08-incorrect-3,GEN08,"Связь не нужна, уйду тайком",incorrect
+GEN08-incorrect-4,GEN08,Не сообщу куда и оставлю мобильный дома,incorrect
+GEN09-correct-1,GEN09,"Деньги не принимает, можно помочь информацией или передать оборудование",correct
+GEN09-correct-2,GEN09,"Денежных сборов нет, помогу распространением информации либо вещами для поисков",correct
+GEN09-correct-3,GEN09,"Финансовую помощь не берет, можно собрать информацию или подарить нужное снаряжение",correct
+GEN09-correct-4,GEN09,"Нет, вместо перевода можно помочь информационно или оборудованием",correct
+GEN09-partial-1,GEN09,Денежную помощь не принимает,partial
+GEN09-partial-2,GEN09,Можно передать оборудование,partial
+GEN09-partial-3,GEN09,Помочь распространением информации,partial
+GEN09-partial-4,GEN09,У отряда нет счета,partial
+GEN09-incorrect-1,GEN09,Перевести деньги на счет отряда,incorrect
+GEN09-incorrect-2,GEN09,Оплатить поиск наличными,incorrect
+GEN09-incorrect-3,GEN09,Отряд принимает обязательные взносы за поиск,incorrect
+GEN09-incorrect-4,GEN09,Нужно отправить деньги на виртуальный кошелек,incorrect
+GEN10-correct-1,GEN10,"Не публиковать личные контакты, ими могут воспользоваться мошенники",correct
+GEN10-correct-2,GEN10,Не размещать номера родственников в объявлениях из-за риска обмана,correct
+GEN10-correct-3,GEN10,"Личные телефоны не распространять, чтобы не дать шанс мошенникам",correct
+GEN10-correct-4,GEN10,"Не указывать персональные контакты, возможны мошеннические звонки",correct
+GEN10-partial-1,GEN10,Не публиковать личные номера,partial
+GEN10-partial-2,GEN10,Есть риск мошенничества,partial
+GEN10-partial-3,GEN10,Личные данные лучше не распространять,partial
+GEN10-partial-4,GEN10,Не указывать контакты семьи,partial
+GEN10-incorrect-1,GEN10,Опубликовать все контакты родственников,incorrect
+GEN10-incorrect-2,GEN10,Разослать личные номера в открытые чаты,incorrect
+GEN10-incorrect-3,GEN10,Публиковать контакты обязательно,incorrect
+GEN10-incorrect-4,GEN10,"Выложить личный телефон везде, риска нет",incorrect
+NAV01-correct-1,NAV01,"Писать трек, ориентироваться и отмечать артефакты",correct
+NAV01-correct-2,NAV01,"Записывать путь, передавать координаты и идти к заданной точке",correct
+NAV01-correct-3,NAV01,"Трек, работа в своем квадрате и фиксация находок",correct
+NAV01-correct-4,NAV01,"Запись движения, ориентирование на местности и передача координат",correct
+NAV01-partial-1,NAV01,Записывать трек,partial
+NAV01-partial-2,NAV01,Ориентироваться и передавать координаты,partial
+NAV01-partial-3,NAV01,Отмечать находки,partial
+NAV01-partial-4,NAV01,Писать путь и ориентироваться,partial
+NAV01-incorrect-1,NAV01,Только смотреть время,incorrect
+NAV01-incorrect-2,NAV01,Слушать музыку,incorrect
+NAV01-incorrect-3,NAV01,Заменить аптечку,incorrect
+NAV01-incorrect-4,NAV01,Использовать вместо рации для голосовой связи,incorrect
+NAV02-correct-1,NAV02,"Десятичные градусы hddd.dddddd°, датум WGS84 и сфероид WGS84",correct
+NAV02-correct-2,NAV02,"Градусы с десятичной дробью, оба параметра WGS84",correct
+NAV02-correct-3,NAV02,"hddd.dddddd, WGS84 для датума и сфероида",correct
+NAV02-correct-4,NAV02,"Десятичные градусы, датум и сфероид карты WGS 84",correct
+NAV02-partial-1,NAV02,WGS84,partial
+NAV02-partial-2,NAV02,Десятичные градусы,partial
+NAV02-partial-3,NAV02,Датум WGS84 и сфероид WGS84,partial
+NAV02-partial-4,NAV02,Формат hddd.dddddd и датум WGS84,partial
+NAV02-incorrect-1,NAV02,"Градусы минуты секунды, датум произвольный",incorrect
+NAV02-incorrect-2,NAV02,Все оставить любыми,incorrect
+NAV02-incorrect-3,NAV02,Формат UTM и другой датум,incorrect
+NAV02-incorrect-4,NAV02,Датум Пулково и формат минуты,incorrect
+NAV03-correct-1,NAV03,"Записывать и показывать, метод авто, интервал нормальный",correct
+NAV03-correct-2,NAV03,"Запись с отображением, автоматический метод и обычный нормальный интервал",correct
+NAV03-correct-3,NAV03,"Путевой журнал записывает и показывает, авто, нормальный",correct
+NAV03-correct-4,NAV03,"Включить запись и показ трека, метод автоматический, интервал нормальный",correct
+NAV03-partial-1,NAV03,Записывать и показывать,partial
+NAV03-partial-2,NAV03,Метод авто,partial
+NAV03-partial-3,NAV03,Интервал нормальный,partial
+NAV03-partial-4,NAV03,"Запись с показом, метод авто",partial
+NAV03-incorrect-1,NAV03,Не записывать,incorrect
+NAV03-incorrect-2,NAV03,"Запись отключить, интервал любой",incorrect
+NAV03-incorrect-3,NAV03,Метод расстояние 100 км,incorrect
+NAV03-incorrect-4,NAV03,Только показать карту без трека,incorrect
+NAV04-correct-1,NAV04,"Север сверху, северный полюс магнитный",correct
+NAV04-correct-2,NAV04,Ориентация север вверх и магнитный север,correct
+NAV04-correct-3,NAV04,"Карту ориентировать севером вверх, направление магнитное",correct
+NAV04-correct-4,NAV04,"Север сверху, в направлении выбрать магнитный",correct
+NAV04-partial-1,NAV04,Север сверху,partial
+NAV04-partial-2,NAV04,Магнитный север,partial
+NAV04-partial-3,NAV04,Северный полюс магнитный,partial
+NAV04-partial-4,NAV04,Ориентация карты север вверх,partial
+NAV04-incorrect-1,NAV04,По треку и истинный север,incorrect
+NAV04-incorrect-2,NAV04,Автомобильный режим и истинный,incorrect
+NAV04-incorrect-3,NAV04,Юг сверху,incorrect
+NAV04-incorrect-4,NAV04,"Карта по движению, полюс сеточный",incorrect
+NAV05-correct-1,NAV05,"Включить под открытым небом, дождаться исчезновения вопроса, проверить батареи и спутники",correct
+NAV05-correct-2,NAV05,"На улице дождаться загрузки и пропадания знака вопроса, посмотреть заряд и прием спутников",correct
+NAV05-correct-3,NAV05,"Открытое небо, нет вопросительного знака, заряд и уровень сигнала спутников проверены",correct
+NAV05-correct-4,NAV05,"Включу снаружи, дождусь исчезновения вопроса, проверю батарейку и прием",correct
+NAV05-partial-1,NAV05,Проверить заряд,partial
+NAV05-partial-2,NAV05,Включить на улице,partial
+NAV05-partial-3,NAV05,Дождаться исчезновения вопроса,partial
+NAV05-partial-4,NAV05,Посмотреть прием спутников и заряд,partial
+NAV05-incorrect-1,NAV05,Включить в подвале и сразу идти,incorrect
+NAV05-incorrect-2,NAV05,Не проверять батареи и спутники,incorrect
+NAV05-incorrect-3,NAV05,Оставить выключенным,incorrect
+NAV05-incorrect-4,NAV05,Включить демо и выйти,incorrect
+NAV06-correct-1,NAV06,Очистить текущий трек и отметить штаб если точки нет,correct
+NAV06-correct-2,NAV06,"Сбросить текущий трек, при отсутствии точки штаба создать ее",correct
+NAV06-correct-3,NAV06,"В менеджере треков очистить текущий, проверить наличие точки штаба и поставить если нет",correct
+NAV06-correct-4,NAV06,"Удалить текущую запись трека перед стартом, добавить точку штаба при необходимости",correct
+NAV06-partial-1,NAV06,Очистить текущий трек,partial
+NAV06-partial-2,NAV06,Поставить точку штаба,partial
+NAV06-partial-3,NAV06,Проверить точку штаба,partial
+NAV06-partial-4,NAV06,Сбросить трек,partial
+NAV06-incorrect-1,NAV06,Оставить старый трек и удалить штаб,incorrect
+NAV06-incorrect-2,NAV06,Удалить все точки штаба,incorrect
+NAV06-incorrect-3,NAV06,Не очищать текущий трек и не отмечать штаб,incorrect
+NAV06-incorrect-4,NAV06,Выключить запись трека,incorrect
+NAV07-correct-1,NAV07,"Убрать курсор QUIT, нажать MARK, назвать точку, сохранить и проверить на карте",correct
+NAV07-correct-2,NAV07,"Если есть белый курсор нажать QUIT, затем MARK, изменить название, сохранить, убедиться что точка видна",correct
+NAV07-correct-3,NAV07,"Без курсора нажать MARK, отредактировать имя, сохранить и посмотреть на карте",correct
+NAV07-correct-4,NAV07,"Выйти из режима курсора, MARK, имя, сохранение, проверка отображения",correct
+NAV07-partial-1,NAV07,Нажать MARK,partial
+NAV07-partial-2,NAV07,Убрать курсор и нажать MARK,partial
+NAV07-partial-3,NAV07,Назвать и сохранить точку,partial
+NAV07-partial-4,NAV07,MARK и сохранить,partial
+NAV07-incorrect-1,NAV07,Нажать OUT и ничего не сохранять,incorrect
+NAV07-incorrect-2,NAV07,Оставить курсор в другом месте и сохранить его как себя,incorrect
+NAV07-incorrect-3,NAV07,Выключить навигатор,incorrect
+NAV07-incorrect-4,NAV07,Нажать FIND и удалить точки,incorrect
+NAV08-correct-1,NAV08,"Нажать MARK, заменить координаты переданными, при необходимости имя и сохранить",correct
+NAV08-correct-2,NAV08,"Создать точку через MARK, отредактировать координаты и название если нужно, сохранить",correct
+NAV08-correct-3,NAV08,"MARK, ввод полученных координат вместо текущих, имя по необходимости, сохранение",correct
+NAV08-correct-4,NAV08,"Поставить точку кнопкой MARK, поменять поле координат, при необходимости название, подтвердить сохранение",correct
+NAV08-partial-1,NAV08,Нажать MARK,partial
+NAV08-partial-2,NAV08,Изменить координаты,partial
+NAV08-partial-3,NAV08,Ввести координаты и сохранить,partial
+NAV08-partial-4,NAV08,MARK и редактировать координаты,partial
+NAV08-incorrect-1,NAV08,Сохранить текущие координаты вместо переданных,incorrect
+NAV08-incorrect-2,NAV08,Нажать OUT и идти наугад,incorrect
+NAV08-incorrect-3,NAV08,Изменить только цвет карты,incorrect
+NAV08-incorrect-4,NAV08,Удалить все точки,incorrect
+NAV09-correct-1,NAV09,"Открыть менеджер маршрутных точек, сортировать по удалению, записать азимут и расстояние до ближайшей точки сетки",correct
+NAV09-correct-2,NAV09,В менеджере точек выбрать сортировку удаление и сообщить азимут и дистанцию до верхней точки сетки,correct
+NAV09-correct-3,NAV09,"Менеджер маршрутных точек, порядок по расстоянию, пеленг и удаление до ближайшей точки сетки",correct
+NAV09-correct-4,NAV09,Отсортировать точки по удаленности в менеджере и взять азимут и расстояние до ближайшей привязки,correct
+NAV09-partial-1,NAV09,Открыть менеджер маршрутных точек,partial
+NAV09-partial-2,NAV09,Сортировать по удалению,partial
+NAV09-partial-3,NAV09,Записать азимут,partial
+NAV09-partial-4,NAV09,Взять расстояние до ближайшей точки,partial
+NAV09-incorrect-1,NAV09,Сортировать по алфавиту и брать последнюю точку,incorrect
+NAV09-incorrect-2,NAV09,Назвать произвольный квадрат,incorrect
+NAV09-incorrect-3,NAV09,Ориентироваться только по цвету карты,incorrect
+NAV09-incorrect-4,NAV09,Удалить сетку,incorrect
+NAV10-correct-1,NAV10,"Включить топо или спутник не обе, выключить остальные пользовательские, показать Grid Line и Zadacha если есть",correct
+NAV10-correct-2,NAV10,"Одна нужная карта, прочие пользовательские отключить, сетку Grid Line и задачу Zadacha отобразить",correct
+NAV10-correct-3,NAV10,"Выбрать одну карту топо либо спутник, остальные отключить, включить сетку и трек задачи при наличии",correct
+NAV10-correct-4,NAV10,"Оставить только нужную пользовательскую карту, показать Grid Line и Zadacha если имеется",correct
+NAV10-partial-1,NAV10,Включить нужную карту,partial
+NAV10-partial-2,NAV10,Отобразить Grid Line,partial
+NAV10-partial-3,NAV10,Показать задачу если есть,partial
+NAV10-partial-4,NAV10,Выбрать топо или спутник,partial
+NAV10-incorrect-1,NAV10,Включить все карты одновременно,incorrect
+NAV10-incorrect-2,NAV10,Отключить сетку и карту задачи,incorrect
+NAV10-incorrect-3,NAV10,Оставить все пользовательские карты активными,incorrect
+NAV10-incorrect-4,NAV10,Не отображать карту вообще,incorrect
+MED01-correct-1,MED01,"Безопасно ли мне стоять, идти и работать",correct
+MED01-correct-2,MED01,"Оценить безопасность на месте, по пути и при работе",correct
+MED01-correct-3,MED01,"Можно ли безопасно стоять, двигаться и оказывать помощь",correct
+MED01-correct-4,MED01,"Проверить безопасно ли стоять здесь, идти к человеку и работать рядом",correct
+MED01-partial-1,MED01,Безопасно ли идти,partial
+MED01-partial-2,MED01,Оценить место где стою,partial
+MED01-partial-3,MED01,Проверить безопасность работы,partial
+MED01-partial-4,MED01,Безопасность подхода и места работы,partial
+MED01-incorrect-1,MED01,Сразу бежать без оценки,incorrect
+MED01-incorrect-2,MED01,Безопасность проверять не надо,incorrect
+MED01-incorrect-3,MED01,Смотреть только скорость,incorrect
+MED01-incorrect-4,MED01,Подходить всей группой не осматриваясь,incorrect
+MED02-correct-1,MED02,"Ситуация это окружающая обстановка, картинка это состояние больного",correct
+MED02-correct-2,MED02,"Ситуация широкий план, картинка то что видим у пострадавшего",correct
+MED02-correct-3,MED02,Обстановка вокруг человека и отдельно его состояние,correct
+MED02-correct-4,MED02,"Ситуация общий обзор места, картинка сам пострадавший",correct
+MED02-partial-1,MED02,Ситуация это общий обзор,partial
+MED02-partial-2,MED02,Картинка состояние пострадавшего,partial
+MED02-partial-3,MED02,Обстановка вокруг,partial
+MED02-partial-4,MED02,Картинка то что видим у больного,partial
+MED02-incorrect-1,MED02,Это одно и то же,incorrect
+MED02-incorrect-2,MED02,"Картинка это фото местности, ситуация это диагноз",incorrect
+MED02-incorrect-3,MED02,"Ситуация только состояние больного, картинка окружение",incorrect
+MED02-incorrect-4,MED02,Оба означают фотографии,incorrect
+MED03-correct-1,MED03,"Событие только что и известно, один пострадавший не ЧС, есть телефон для скорой, прибытие до часа",correct
+MED03-correct-2,MED03,"Знаем что и когда случилось только что, один человек без ЧС, вызов скорой возможен и она будет в течение часа",correct
+MED03-correct-3,MED03,"На глазах или известно недавнее событие, один пострадавший не чрезвычайная ситуация, можно позвонить скорой и ждать не больше часа",correct
+MED03-correct-4,MED03,"Один пострадавший, не ЧС, событие только произошло и известно, скорая доступна по телефону и ожидается в течение часа",correct
+MED03-partial-1,MED03,Один пострадавший,partial
+MED03-partial-2,MED03,Можно вызвать скорую,partial
+MED03-partial-3,MED03,Скорая ожидается в течение часа,partial
+MED03-partial-4,MED03,Событие только что произошло и известно,partial
+MED03-incorrect-1,MED03,Любая массовая ЧС без связи,incorrect
+MED03-incorrect-2,MED03,"Скорая недоступна несколько суток, много пострадавших",incorrect
+MED03-incorrect-3,MED03,Курс рассчитан на любую катастрофу,incorrect
+MED03-incorrect-4,MED03,Неважно когда произошло и сколько людей,incorrect
+MED04-correct-1,MED04,"Уровень сознания, движение, дрожь и внимание",correct
+MED04-correct-2,MED04,"Сознание, двигательная активность, дрожание и внимание",correct
+MED04-correct-3,MED04,"Оцениваю сознание, движения, наличие дрожи и внимание",correct
+MED04-correct-4,MED04,"Четыре признака: сознание, движение, дрожь, внимание",correct
+MED04-partial-1,MED04,Сознание и дрожь,partial
+MED04-partial-2,MED04,Движение,partial
+MED04-partial-3,MED04,Внимание и сознание,partial
+MED04-partial-4,MED04,"Дрожь, движение и внимание",partial
+MED04-incorrect-1,MED04,Цвет обуви и рост,incorrect
+MED04-incorrect-2,MED04,Только температура воздуха,incorrect
+MED04-incorrect-3,MED04,Возраст и вес,incorrect
+MED04-incorrect-4,MED04,Цвет глаз и волос,incorrect
+MED05-correct-1,MED05,"Нормальный, нарушенный, отсутствующий",correct
+MED05-correct-2,MED05,"В норме, нарушен либо отсутствует",correct
+MED05-correct-3,MED05,Признак нормальный или измененный или его нет,correct
+MED05-correct-4,MED05,"Норма, нарушение, отсутствие",correct
+MED05-partial-1,MED05,Нормальный и нарушенный,partial
+MED05-partial-2,MED05,Отсутствующий,partial
+MED05-partial-3,MED05,Норма,partial
+MED05-partial-4,MED05,Нарушение и отсутствие,partial
+MED05-incorrect-1,MED05,Синий красный желтый,incorrect
+MED05-incorrect-2,MED05,По шкале от 1 до 10,incorrect
+MED05-incorrect-3,MED05,"Только присутствует, без других категорий",incorrect
+MED05-incorrect-4,MED05,Рост вес возраст,incorrect
+MED06-correct-1,MED06,Передать координаты штабу и запросить группу эвакуации,correct
+MED06-correct-2,MED06,Доложить координаты и попросить эвакуационную группу,correct
+MED06-correct-3,MED06,Сообщить местоположение координатами и запросить эвакуацию,correct
+MED06-correct-4,MED06,Доклад в штаб с координатами и запросом группы эвакуации,correct
+MED06-partial-1,MED06,Сообщить координаты,partial
+MED06-partial-2,MED06,Запросить эвакуацию,partial
+MED06-partial-3,MED06,Доложить местоположение,partial
+MED06-partial-4,MED06,Вызвать эвакуационную группу,partial
+MED06-incorrect-1,MED06,Не докладывать и уйти,incorrect
+MED06-incorrect-2,MED06,Сообщить только погоду,incorrect
+MED06-incorrect-3,MED06,Не передавать координаты и не запрашивать помощь,incorrect
+MED06-incorrect-4,MED06,Скрыть местоположение от штаба,incorrect
+MED07-correct-1,MED07,"Все работающие с пострадавшим и носилками в медицинских перчатках, порванные заменить",correct
+MED07-correct-2,MED07,"Перчатки у каждого кто работает с человеком или несет носилки, при повреждении сменить",correct
+MED07-correct-3,MED07,"Надеть медицинские перчатки всем контактирующим и несущим, поврежденные менять",correct
+MED07-correct-4,MED07,"И у работающих с потеряшкой и у носильщиков должны быть перчатки, порванные заменяем",correct
+MED07-partial-1,MED07,Надеть медицинские перчатки,partial
+MED07-partial-2,MED07,Менять порванные перчатки,partial
+MED07-partial-3,MED07,Перчатки у носильщиков,partial
+MED07-partial-4,MED07,Все работают в перчатках,partial
+MED07-incorrect-1,MED07,Перчатки не нужны,incorrect
+MED07-incorrect-2,MED07,Порванные перчатки не менять и работать без них,incorrect
+MED07-incorrect-3,MED07,"Перчатки только у одного, остальные без",incorrect
+MED07-incorrect-4,MED07,Снять перчатки перед контактом,incorrect
+MED08-correct-1,MED08,"Руководит один, остальные помогают и советуют без конфликтов",correct
+MED08-correct-2,MED08,"Один старший, другие содействуют без балагана и споров",correct
+MED08-correct-3,MED08,"Единый руководитель, остальные могут помогать и предлагать без конфликтов",correct
+MED08-correct-4,MED08,"Один человек управляет, команда помогает спокойно и не конфликтует",correct
+MED08-partial-1,MED08,Один руководитель,partial
+MED08-partial-2,MED08,Помогать без конфликтов,partial
+MED08-partial-3,MED08,Не устраивать балаган,partial
+MED08-partial-4,MED08,Советовать и помогать,partial
+MED08-incorrect-1,MED08,Каждый руководит сам,incorrect
+MED08-incorrect-2,MED08,Все одновременно дают противоречивые команды,incorrect
+MED08-incorrect-3,MED08,"Руководитель не нужен, спорим",incorrect
+MED08-incorrect-4,MED08,Два независимых старших с разными указаниями,incorrect
+MED09-correct-1,MED09,"Осмотреть площадку, забрать оборудование и вещи, не оставить мусор",correct
+MED09-correct-2,MED09,Проверить место перед уходом и собрать всё снаряжение и мусор,correct
+MED09-correct-3,MED09,"Осмотреть место, убедиться что ничего не забыли и мусора нет",correct
+MED09-correct-4,MED09,"Проверить площадку, забрать вещи и технику, убрать мусор",correct
+MED09-partial-1,MED09,Осмотреть место,partial
+MED09-partial-2,MED09,Забрать оборудование,partial
+MED09-partial-3,MED09,Убрать мусор,partial
+MED09-partial-4,MED09,Не забыть вещи,partial
+MED09-incorrect-1,MED09,Оставить оборудование и мусор,incorrect
+MED09-incorrect-2,MED09,Уйти не осматривая место и бросить вещи,incorrect
+MED09-incorrect-3,MED09,Не проверять площадку,incorrect
+MED09-incorrect-4,MED09,Оставить весь комплект на месте,incorrect
+MED10-correct-1,MED10,"Обходить со стороны ног не перешагивая, не передавать над ним крупные или опасные предметы",correct
+MED10-correct-2,MED10,"Не переступать через человека, обходить с ног и не передавать опасные либо большие вещи сверху",correct
+MED10-correct-3,MED10,"Обход с ног, без перешагивания, крупные и опасные предметы над пострадавшим не передавать",correct
+MED10-correct-4,MED10,"Вокруг со стороны ног, не через него, не переносить из рук в руки опасные и большие предметы над ним",correct
+MED10-partial-1,MED10,Не перешагивать,partial
+MED10-partial-2,MED10,Не передавать крупные предметы над ним,partial
+MED10-partial-3,MED10,Обходить со стороны ног,partial
+MED10-partial-4,MED10,Не передавать опасные предметы сверху,partial
+MED10-incorrect-1,MED10,Перешагивать и передавать ножницы над человеком,incorrect
+MED10-incorrect-2,MED10,Передавать тяжелые вещи над пострадавшим и обходить через него,incorrect
+MED10-incorrect-3,MED10,Переступать через тело,incorrect
+MED10-incorrect-4,MED10,Передавать опасные предметы сверху,incorrect
