@@ -12,6 +12,7 @@ import mlflow.sklearn
 import sklearn
 
 from dotenv import load_dotenv
+from mlflow.models import infer_signature
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.linear_model import LogisticRegression
@@ -303,10 +304,19 @@ def train_and_evaluate(model, model_name):
         )
 
         # Сохраняем модель в MLflow
+        # Явно описываем формат входных и выходных данных модели
+        input_example = X_train.iloc[:2].to_numpy(dtype=str)
+
+        signature = infer_signature(
+            input_example,
+            model.predict(input_example)
+        )
+
         mlflow.sklearn.log_model(
             model,
             artifact_path="model",
-            input_example=X_train.iloc[:2].tolist()
+            input_example=input_example,
+            signature=signature
         )
 
         print(f"\n{'=' * 50}")
