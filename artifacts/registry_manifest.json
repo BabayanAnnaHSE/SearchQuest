@@ -1,0 +1,97 @@
+{
+  "registered_model": "SearchQuestClassifier",
+  "threshold": 0.75,
+  "versions": {
+    "baseline": {
+      "version": "1",
+      "run_id": "7d0810c3801c46f991129d43c8304581",
+      "quality_gate": "BLOCKED",
+      "evaluation": [
+        {
+          "eval_set": "regression_v1",
+          "role": "baseline",
+          "source_run_id": "7d0810c3801c46f991129d43c8304581",
+          "eval_hash": "307154f00cc7099f4b3912c7372074561d1abb2be9df8622038f37016ab1bfcd",
+          "accuracy": 0.5,
+          "macro_f1": 0.4386724386724386,
+          "valid_count": 18,
+          "invalid_count": 2,
+          "invalid_passed": 2,
+          "critical_false_correct": 0,
+          "passed": false,
+          "checks": {
+            "macro_f1": false,
+            "invalid_input": true,
+            "critical_false_correct": true
+          },
+          "eval_run_id": "c9cbb9d969aa47208f32296092ad8638"
+        },
+        {
+          "eval_set": "holdout_v2",
+          "role": "baseline",
+          "source_run_id": "7d0810c3801c46f991129d43c8304581",
+          "eval_hash": "b3aed080f277a218fac0e11a7e690aa9b7fa403f31c9a420cbb4dd9c3e5c9556",
+          "accuracy": 0.6666666666666666,
+          "macro_f1": 0.6555555555555556,
+          "valid_count": 18,
+          "invalid_count": 2,
+          "invalid_passed": 2,
+          "critical_false_correct": 0,
+          "passed": false,
+          "checks": {
+            "macro_f1": false,
+            "invalid_input": true,
+            "critical_false_correct": true
+          },
+          "eval_run_id": "df0163c4ddb74f97a62e8bdab642d3ff"
+        }
+      ]
+    },
+    "candidate": {
+      "version": "2",
+      "run_id": "dd93db665eff4fa4b3e6dcc98a734fd0",
+      "quality_gate": "BLOCKED",
+      "evaluation": [
+        {
+          "eval_set": "regression_v1",
+          "role": "candidate",
+          "source_run_id": "dd93db665eff4fa4b3e6dcc98a734fd0",
+          "eval_hash": "307154f00cc7099f4b3912c7372074561d1abb2be9df8622038f37016ab1bfcd",
+          "accuracy": 0.6666666666666666,
+          "macro_f1": 0.6204906204906204,
+          "valid_count": 18,
+          "invalid_count": 2,
+          "invalid_passed": 2,
+          "critical_false_correct": 0,
+          "passed": false,
+          "checks": {
+            "macro_f1": false,
+            "invalid_input": true,
+            "critical_false_correct": true
+          },
+          "eval_run_id": "28ec1577f1d74e4288a590372920dbf6"
+        },
+        {
+          "eval_set": "holdout_v2",
+          "role": "candidate",
+          "source_run_id": "dd93db665eff4fa4b3e6dcc98a734fd0",
+          "eval_hash": "b3aed080f277a218fac0e11a7e690aa9b7fa403f31c9a420cbb4dd9c3e5c9556",
+          "accuracy": 0.8888888888888888,
+          "macro_f1": 0.8857142857142857,
+          "valid_count": 18,
+          "invalid_count": 2,
+          "invalid_passed": 2,
+          "critical_false_correct": 0,
+          "passed": true,
+          "checks": {
+            "macro_f1": true,
+            "invalid_input": true,
+            "critical_false_correct": true
+          },
+          "eval_run_id": "dd0c8ebd838f456680f8a8ae0e7fe816"
+        }
+      ]
+    }
+  },
+  "production_alias_changed": false
+}
