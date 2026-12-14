@@ -1,0 +1,95 @@
+{
+  "threshold": 0.75,
+  "hashes": {
+    "eval_hash": "307154f00cc7099f4b3912c7372074561d1abb2be9df8622038f37016ab1bfcd",
+    "scenarios_hash": "cda9278c257e52de0d6cd082619a2d0601285d382ca7504e8d2566e031aa7c36",
+    "train_hash": "3d70a4602886b4a2ff02c7102ebfbf87e00d3a8f09bf0145a878594df595d332",
+    "validation_hash": "4ca611788b25e783d5b4522ce3e33af35615d4cac9380e9eac0ffacceae3786a",
+    "eval_v2_hash": "b3aed080f277a218fac0e11a7e690aa9b7fa403f31c9a420cbb4dd9c3e5c9556"
+  },
+  "candidate_run_id": "dd93db665eff4fa4b3e6dcc98a734fd0",
+  "baseline_run_id": "7d0810c3801c46f991129d43c8304581",
+  "results": [
+    {
+      "eval_set": "regression_v1",
+      "role": "baseline",
+      "source_run_id": "7d0810c3801c46f991129d43c8304581",
+      "eval_hash": "307154f00cc7099f4b3912c7372074561d1abb2be9df8622038f37016ab1bfcd",
+      "accuracy": 0.5,
+      "macro_f1": 0.4386724386724386,
+      "valid_count": 18,
+      "invalid_count": 2,
+      "invalid_passed": 2,
+      "critical_false_correct": 0,
+      "passed": false,
+      "checks": {
+        "macro_f1": false,
+        "invalid_input": true,
+        "critical_false_correct": true
+      },
+      "eval_run_id": "c9cbb9d969aa47208f32296092ad8638"
+    },
+    {
+      "eval_set": "regression_v1",
+      "role": "candidate",
+      "source_run_id": "dd93db665eff4fa4b3e6dcc98a734fd0",
+      "eval_hash": "307154f00cc7099f4b3912c7372074561d1abb2be9df8622038f37016ab1bfcd",
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.6204906204906204,
+      "valid_count": 18,
+      "invalid_count": 2,
+      "invalid_passed": 2,
+      "critical_false_correct": 0,
+      "passed": false,
+      "checks": {
+        "macro_f1": false,
+        "invalid_input": true,
+        "critical_false_correct": true
+      },
+      "eval_run_id": "28ec1577f1d74e4288a590372920dbf6"
+    },
+    {
+      "eval_set": "holdout_v2",
+      "role": "baseline",
+      "source_run_id": "7d0810c3801c46f991129d43c8304581",
+      "eval_hash": "b3aed080f277a218fac0e11a7e690aa9b7fa403f31c9a420cbb4dd9c3e5c9556",
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.6555555555555556,
+      "valid_count": 18,
+      "invalid_count": 2,
+      "invalid_passed": 2,
+      "critical_false_correct": 0,
+      "passed": false,
+      "checks": {
+        "macro_f1": false,
+        "invalid_input": true,
+        "critical_false_correct": true
+      },
+      "eval_run_id": "df0163c4ddb74f97a62e8bdab642d3ff"
+    },
+    {
+      "eval_set": "holdout_v2",
+      "role": "candidate",
+      "source_run_id": "dd93db665eff4fa4b3e6dcc98a734fd0",
+      "eval_hash": "b3aed080f277a218fac0e11a7e690aa9b7fa403f31c9a420cbb4dd9c3e5c9556",
+      "accuracy": 0.8888888888888888,
+      "macro_f1": 0.8857142857142857,
+      "valid_count": 18,
+      "invalid_count": 2,
+      "invalid_passed": 2,
+      "critical_false_correct": 0,
+      "passed": true,
+      "checks": {
+        "macro_f1": true,
+        "invalid_input": true,
+        "critical_false_correct": true
+      },
+      "eval_run_id": "dd0c8ebd838f456680f8a8ae0e7fe816"
+    }
+  ],
+  "decisions": {
+    "baseline": false,
+    "candidate": false
+  },
+  "passed": false
+}

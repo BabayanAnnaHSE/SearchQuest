@@ -1,0 +1,5 @@
+eval_set,role,accuracy,macro_f1,valid_count,invalid_count,invalid_passed,critical_false_correct,passed
+regression_v1,baseline,0.5,0.4386724386724386,18,2,2,0,False
+regression_v1,candidate,0.6666666666666666,0.6204906204906204,18,2,2,0,False
+holdout_v2,baseline,0.6666666666666666,0.6555555555555556,18,2,2,0,False
+holdout_v2,candidate,0.8888888888888888,0.8857142857142857,18,2,2,0,True
