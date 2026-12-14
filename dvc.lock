@@ -1,0 +1,102 @@
+schema: '2.0'
+stages:
+  prepare:
+    cmd: python -m pipeline.lifecycle prepare
+    deps:
+    - path: app/embedding_features.py
+      hash: md5
+      md5: 87a10281bae3fd8e6bbe286af601cd7a
+      size: 1768
+    - path: app/input_validation.py
+      hash: md5
+      md5: 40a099230837c96b96f8409804341d0a
+      size: 369
+    - path: app/reference_features.py
+      hash: md5
+      md5: 1d9ba1d8a7e4d19ec52a2ef03f61aeb2
+      size: 1708
+    - path: data/scenarios.csv
+      hash: md5
+      md5: 6273f57a706f01f0fd12a0de8af0aa20
+      size: 19295
+    - path: data/train.csv
+      hash: md5
+      md5: bc025024394baec2dd7d64df7f8edf29
+      size: 221269
+    - path: data/validation.csv
+      hash: md5
+      md5: 2dc1856b675946008d7c3bd322453cb8
+      size: 10713
+    - path: eval/eval.csv
+      hash: md5
+      md5: 488b09fcb944de5d632c02056a500075
+      size: 3566
+    - path: eval/eval_v2.csv
+      hash: md5
+      md5: fae46a44b8c1771740f9eb419e382565
+      size: 4056
+    - path: params.yaml
+      hash: md5
+      md5: 8da5958b99cdea650f624f554a16ef1a
+      size: 849
+    - path: pipeline/evaluate.py
+      hash: md5
+      md5: 5bdc8ab163799dd855f1225045a3c71b
+      size: 4799
+    - path: pipeline/evaluate_embeddings.py
+      hash: md5
+      md5: 59382274b9fc22e67670dc65ea2bc052
+      size: 6854
+    - path: pipeline/lifecycle.py
+      hash: md5
+      md5: 7700ea219b18803cc22d929ad85cd927
+      size: 17418
+    - path: pipeline/validate.py
+      hash: md5
+      md5: e780d42d8293486c9e14564ea00bfa5c
+      size: 1893
+    - path: requirements-embeddings.txt
+      hash: md5
+      md5: 1cfc7e125b893c5c6673d3d8075e48fd
+      size: 107
+    - path: requirements.txt
+      hash: md5
+      md5: 750408ba233111c2a978757038122f40
+      size: 252
+    outs:
+    - path: runtime/prepare.json
+      hash: md5
+      md5: f1caf8143fef0fd75b62bc0364d419c9
+      size: 753
+  train:
+    cmd: python -m pipeline.lifecycle train
+    deps:
+    - path: pipeline/lifecycle.py
+      hash: md5
+      md5: 7700ea219b18803cc22d929ad85cd927
+      size: 17418
+    - path: runtime/prepare.json
+      hash: md5
+      md5: f1caf8143fef0fd75b62bc0364d419c9
+      size: 753
+    outs:
+    - path: runtime/train.json
+      hash: md5
+      md5: 2d6e65dbda61eca352410abf319cc3bb
+      size: 1086
+  evaluate:
+    cmd: python -m pipeline.lifecycle evaluate
+    deps:
+    - path: pipeline/lifecycle.py
+      hash: md5
+      md5: 7700ea219b18803cc22d929ad85cd927
+      size: 17418
+    - path: runtime/train.json
+      hash: md5
+      md5: 2d6e65dbda61eca352410abf319cc3bb
+      size: 1086
+    outs:
+    - path: runtime/evaluation.json
+      hash: md5
+      md5: 799c1ca803ea4120931272554cd69b03
+      size: 3000
