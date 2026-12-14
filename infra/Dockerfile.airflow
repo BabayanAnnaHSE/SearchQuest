@@ -1,0 +1,9 @@
+FROM apache/airflow:2.10.5-python3.11
+USER airflow
+COPY --chown=airflow:root requirements.txt requirements-embeddings.txt /tmp/sq-requirements/
+# Separate venv: Airflow and MLflow use different dependency constraints.
+RUN python -m venv /home/airflow/sq-venv && \
+    /home/airflow/sq-venv/bin/pip install --no-cache-dir torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu && \
+    /home/airflow/sq-venv/bin/pip install --no-cache-dir -r /tmp/sq-requirements/requirements-embeddings.txt && \
+    /home/airflow/sq-venv/bin/pip check && \
+    mkdir -p /home/airflow/mlflow /home/airflow/searchquest /home/airflow/hf-cache

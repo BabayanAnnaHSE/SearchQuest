@@ -32,3 +32,9 @@ logs/
 # Временные файлы ОС
 .DS_Store
 Thumbs.db
+
+# Артефакты автоматизированного pipeline
+runtime/
+
+# Обученные модели
+models/*.joblib

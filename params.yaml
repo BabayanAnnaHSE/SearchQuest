@@ -39,3 +39,9 @@ combined_candidate:
 mlflow:
   experiment_name: SearchQuest
   tracking_uri: http://127.0.0.1:5000  
+
+release_candidate:
+  C: 10
+  similarity_weight: 0.25
+  char_ngram_range: [3, 5]
+  max_iter: 1000

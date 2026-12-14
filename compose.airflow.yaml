@@ -1,0 +1,57 @@
+services:
+  tracking:
+    image: searchquest-airflow:2.10.5
+    build:
+      context: .
+      dockerfile: infra/Dockerfile.airflow
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - >-
+        exec /home/airflow/sq-venv/bin/mlflow server
+        --backend-store-uri sqlite:////home/airflow/mlflow/mlflow.db
+        --serve-artifacts --artifacts-destination /home/airflow/mlflow/artifacts
+        --host 0.0.0.0 --port 5000 --workers 1
+    ports:
+      - "127.0.0.1:5001:5000"
+    volumes:
+      - tracking_data:/home/airflow/mlflow
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/health', timeout=5)"]
+      interval: 10s
+      timeout: 8s
+      retries: 12
+  airflow:
+    image: searchquest-airflow:2.10.5
+    depends_on:
+      tracking:
+        condition: service_healthy
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      AIRFLOW__CORE__DAGS_FOLDER: /source/dags
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "True"
+      AIRFLOW__WEBSERVER__WORKERS: "1"
+      AIRFLOW__SCHEDULER__PARSING_PROCESSES: "1"
+      MLFLOW_TRACKING_URI: http://tracking:5000
+      HF_HOME: /home/airflow/hf-cache
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - >-
+        set -e;
+        if [ ! -d /home/airflow/searchquest/.git ]; then
+          git -c safe.directory=/source clone --no-hardlinks /source /home/airflow/searchquest;
+        else
+          git -C /home/airflow/searchquest -c safe.directory=/source fetch origin main;
+          git -C /home/airflow/searchquest reset --hard FETCH_HEAD;
+        fi;
+        exec airflow standalone
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - .:/source:ro
+      - airflow_data:/opt/airflow
+      - hf_cache:/home/airflow/hf-cache
+volumes:
+  tracking_data:
+  airflow_data:
+  hf_cache:

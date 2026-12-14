@@ -1,0 +1,56 @@
+# Данные остаются в Git, DVC управляет зависимостями и выходами стадий.
+stages:
+  prepare:
+    cmd: python -m pipeline.lifecycle prepare
+    deps:
+      - pipeline/lifecycle.py
+      - pipeline/evaluate.py
+      - pipeline/evaluate_embeddings.py
+      - pipeline/validate.py
+      - app/input_validation.py
+      - app/reference_features.py
+      - app/embedding_features.py
+      - requirements.txt
+      - requirements-embeddings.txt
+      - params.yaml
+      - data/scenarios.csv
+      - data/train.csv
+      - data/validation.csv
+      - eval/eval.csv
+      - eval/eval_v2.csv
+    outs:
+      - runtime/prepare.json:
+          cache: false
+  train:
+    cmd: python -m pipeline.lifecycle train
+    deps:
+      - runtime/prepare.json
+      - pipeline/lifecycle.py
+    outs:
+      - runtime/train.json:
+          cache: false
+  evaluate:
+    cmd: python -m pipeline.lifecycle evaluate
+    deps:
+      - runtime/train.json
+      - pipeline/lifecycle.py
+    outs:
+      - runtime/evaluation.json:
+          cache: false
+  validate:
+    cmd: python -m pipeline.lifecycle validate --strict
+    deps:
+      - runtime/evaluation.json
+      - pipeline/lifecycle.py
+    outs:
+      - runtime/gate.json:
+          cache: false
+  publish:
+    cmd: python -m pipeline.lifecycle publish
+    deps:
+      - runtime/gate.json
+      - pipeline/lifecycle.py
+    outs:
+      - runtime/production.json:
+          cache: false
+          persist: true
