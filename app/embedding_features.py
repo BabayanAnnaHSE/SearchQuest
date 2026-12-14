@@ -4,7 +4,7 @@ import numpy as np
 from sklearn.base import BaseEstimator, TransformerMixin
 
 MODEL_ID = 'sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2'
-REVISION = 'a9c555277f9bcf24f28fa5e092e665fc6f7c49cd'
+REVISION = '86741b4e3f5cb7765a600d3a3d55a0f6a6cb443d'
 
 
 @lru_cache(maxsize=1)
