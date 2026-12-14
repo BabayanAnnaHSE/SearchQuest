@@ -38,6 +38,8 @@ services:
     command:
       - >-
         set -e;
+        git config --global --add safe.directory /source;
+        git config --global --add safe.directory /source/.git; 
         if [ ! -d /home/airflow/searchquest/.git ]; then
           git -c safe.directory=/source clone --no-hardlinks /source /home/airflow/searchquest;
         else
