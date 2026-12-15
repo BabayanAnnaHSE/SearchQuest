@@ -43,8 +43,13 @@ class RegistryAdapter:
         if mode == 'production' and gate != 'PASS':
             raise RuntimeError('Model has not passed quality gate')
         run = client.get_run(mv.run_id)
-        digest = hashlib.sha256((ROOT / 'data/scenarios.csv').read_bytes()).hexdigest()
-        if run.data.tags.get('scenarios_hash') != digest:
+        # Учитываем различия переносов строк Windows и Linux
+        raw = (ROOT / 'data/scenarios.csv').read_bytes()
+        digests = {
+            hashlib.sha256(raw).hexdigest(),
+            hashlib.sha256(raw.replace(b'\r\n', b'\n')).hexdigest()
+        }
+        if run.data.tags.get('scenarios_hash') not in digests:
             raise RuntimeError('Scenario version mismatch')
         self.model = mlflow.sklearn.load_model(f'models:/{NAME}/{mv.version}')
         self.info = {'mode': mode, 'version': str(mv.version), 'run_id': mv.run_id,
