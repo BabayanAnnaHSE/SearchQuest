@@ -1,0 +1,2 @@
+model,accuracy,macro_f1,run_id
+embedding_v2_e2_c10,0.8444444444444444,0.8461884542923825,12671ab8f1f347a6a34fcd0d180d6de2
