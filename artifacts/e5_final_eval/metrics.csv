@@ -1,0 +1,4 @@
+eval_set,accuracy,macro_f1,valid_count,invalid_count,invalid_passed,critical_false_correct,passed
+regression_v1,0.6666666666666666,0.6204906204906204,18,2,2,0,False
+regression_v2,0.8333333333333334,0.8222222222222223,18,2,2,0,True
+holdout_v3_synthetic,0.6555555555555556,0.5555555555555555,90,10,10,0,False
