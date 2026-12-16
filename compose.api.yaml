@@ -1,0 +1,26 @@
+services:
+  api:
+    image: searchquest-api:0.2.0
+    build:
+      context: .
+      dockerfile: Dockerfile
+    depends_on:
+      tracking:
+        condition: service_healthy
+    environment:
+      MLFLOW_TRACKING_URI: http://tracking:5000
+      SQ_MODE: ${SQ_MODE:-production}
+      SQ_DEMO_VERSION: ${SQ_DEMO_VERSION:-}
+      HF_HOME: /home/airflow/hf-cache
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - hf_cache:/home/airflow/hf-cache
+      - api_logs:/home/airflow/searchquest/logs
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"]
+      interval: 10s
+      timeout: 8s
+      retries: 12
+volumes:
+  api_logs:

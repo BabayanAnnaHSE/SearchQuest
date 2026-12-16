@@ -26,6 +26,21 @@ class Answer(BaseModel):
     answer: StrictStr = Field(max_length=2000)
 
 
+class Prediction(BaseModel):
+    request_id: str
+    scenario_id: str
+    prediction: str
+    provisional: bool
+    model_version: str
+    mode: str
+    quality_gate: str
+    reference_answer: str
+    explanation: str
+    source: str
+    source_section: str
+    disclaimer: str
+
+
 class RegistryAdapter:
     def __init__(self):
         import mlflow
@@ -38,17 +53,23 @@ class RegistryAdapter:
         mlflow.set_tracking_uri(uri)
         client = MlflowClient(tracking_uri=uri)
         alias = 'candidate' if mode == 'demo' else 'production'
-        mv = client.get_model_version_by_alias(NAME, alias)
+        selected = os.getenv('SQ_DEMO_VERSION', '').strip()
+        if selected and mode != 'demo':
+            raise ValueError('SQ_DEMO_VERSION is only allowed in demo mode')
+        if selected and not selected.isdecimal():
+            raise ValueError('Invalid demo version')
+        mv = (client.get_model_version(NAME, selected) if selected else
+              client.get_model_version_by_alias(NAME, alias))
+        if selected:
+            alias = None
         gate = mv.tags.get('quality_gate', 'UNKNOWN')
         if mode == 'production' and gate != 'PASS':
             raise RuntimeError('Model has not passed quality gate')
         run = client.get_run(mv.run_id)
-        # Учитываем различия переносов строк Windows и Linux
         raw = (ROOT / 'data/scenarios.csv').read_bytes()
-        digests = {
-            hashlib.sha256(raw).hexdigest(),
-            hashlib.sha256(raw.replace(b'\r\n', b'\n')).hexdigest()
-        }
+        digests = {hashlib.sha256(raw).hexdigest(),
+                   hashlib.sha256(raw.replace(b'\r\n', b'\n')).hexdigest(),
+                   hashlib.sha256(raw.replace(b'\r\n', b'\n').replace(b'\n', b'\r\n')).hexdigest()}
         if run.data.tags.get('scenarios_hash') not in digests:
             raise RuntimeError('Scenario version mismatch')
         self.model = mlflow.sklearn.load_model(f'models:/{NAME}/{mv.version}')
@@ -89,7 +110,7 @@ def create_app(adapter_factory=RegistryAdapter, log_path=None):
                 try:
                     adapter = adapter_factory()
                 except Exception as exc:
-                    logging.getLogger('searchquest').warning('Model unavailable: %s', type(exc).__name__)
+                    logging.getLogger('searchquest').exception('Model unavailable')
                     raise HTTPException(503, 'model_unavailable') from None
             return adapter
 
@@ -97,6 +118,7 @@ def create_app(adapter_factory=RegistryAdapter, log_path=None):
     async def record(request: Request, call_next):
         nonlocal total_ms, slow
         rid = uuid4().hex
+        request.state.request_id = rid
         start = time.perf_counter()
         try:
             response = await call_next(request)
@@ -109,6 +131,7 @@ def create_app(adapter_factory=RegistryAdapter, log_path=None):
                      'version': adapter.info['version'] if adapter else None,
                      'mode': adapter.info['mode'] if adapter else None,
                      'input_chars': getattr(request.state, 'input_chars', None),
+                     'prediction': getattr(request.state, 'prediction', None),
                      'timestamp': time.time()}
             with lock:
                 counts[response.status_code] += 1
@@ -123,6 +146,7 @@ def create_app(adapter_factory=RegistryAdapter, log_path=None):
     def health():
         return {'status': 'ok', 'model_loaded': adapter is not None}
 
+    @api.get('/version')
     @api.get('/model-info')
     def model_info():
         return {**get_adapter().info, 'disclaimer': DISCLAIMER}
@@ -131,7 +155,7 @@ def create_app(adapter_factory=RegistryAdapter, log_path=None):
     def list_scenarios():
         return [{'scenario_id': sid, 'category': s['category'], 'question': s['question']} for sid, s in lookup.items()]
 
-    @api.post('/predict')
+    @api.post('/predict', response_model=Prediction)
     def predict(body: Answer, request: Request):
         request.state.input_chars = len(body.answer)
         error = validate_input(body.scenario_id, body.answer, lookup)
@@ -142,7 +166,8 @@ def create_app(adapter_factory=RegistryAdapter, log_path=None):
         label = a.predict(s, body.answer)
         if label not in ('correct', 'partial', 'incorrect'):
             raise HTTPException(503, 'unexpected_prediction')
-        return {'scenario_id': body.scenario_id, 'prediction': label,
+        request.state.prediction = label
+        return {'request_id': request.state.request_id, 'scenario_id': body.scenario_id, 'prediction': label,
                 'provisional': True, 'model_version': a.info['version'],
                 'mode': a.info['mode'], 'quality_gate': a.info['quality_gate'],
                 'reference_answer': s['reference_answer'], 'explanation': s['explanation'],
