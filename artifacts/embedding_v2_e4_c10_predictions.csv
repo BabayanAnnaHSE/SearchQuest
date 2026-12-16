@@ -1,0 +1,91 @@
+id,scenario_id,answer,label,prediction,is_correct
+GEN01-correct-5,GEN01,"Сохранить контакт штаба, проверить батарею и канал на 3 м, затем связь на удалении 250 м",correct,correct,True
+GEN01-partial-5,GEN01,Возьму номер штаба и проверю канал на 3 м,partial,partial,True
+GEN01-incorrect-5,GEN01,Номер штаба не нужен,incorrect,partial,False
+GEN02-correct-5,GEN02,"Не наклоняю рацию, держу в 10–15 сантиметрах и начинаю речь спустя пару-тройку секунд",correct,incorrect,False
+GEN02-partial-5,GEN02,"На расстоянии 15 см, вертикально",partial,partial,True
+GEN02-incorrect-5,GEN02,Держать в метре от лица и не ждать,incorrect,incorrect,True
+GEN03-correct-5,GEN03,"Группа останавливается, только руководитель группы перемещается вдоль цепи",correct,incorrect,False
+GEN03-partial-5,GEN03,Стоим и ждем,partial,partial,True
+GEN03-incorrect-5,GEN03,Любой участник может свободно ходить по цепи,incorrect,incorrect,True
+GEN04-correct-5,GEN04,"Каждому литр независимо от погоды, аптечка минимум одна с человеком умеющим пользоваться",correct,correct,True
+GEN04-partial-5,GEN04,Вода не менее литра,partial,incorrect,False
+GEN04-incorrect-5,GEN04,Только перекус без воды и аптечки,incorrect,incorrect,True
+GEN05-correct-5,GEN05,"Сразу полиция и заявка в ЛизаАлерт, трех суток не ждем",correct,correct,True
+GEN05-partial-5,GEN05,Обратиться в полицию без ожидания,partial,partial,True
+GEN05-incorrect-5,GEN05,"Заявление не подавать, ждать три дня",incorrect,incorrect,True
+GEN06-correct-5,GEN06,"Остаться с ребенком там где встретил, вызвать полицию и если возможно связаться с семьей",correct,partial,False
+GEN06-partial-5,GEN06,Буду ждать с ребенком и позвоню родителям,partial,incorrect,False
+GEN06-incorrect-5,GEN06,Уведу далеко от места встречи,incorrect,incorrect,True
+GEN07-correct-5,GEN07,"Сообщить 112, слушать спасателей, не перемещаться, сохранять тепло и откликаться на шум",correct,correct,True
+GEN07-partial-5,GEN07,Не уйду и буду отвечать на шум,partial,incorrect,False
+GEN07-incorrect-5,GEN07,Буду бегать по лесу не сообщая никому,incorrect,incorrect,True
+GEN08-correct-5,GEN08,"Предупрежу близких о месте и времени, возьму заряженный мобильник и запасной источник питания",correct,incorrect,False
+GEN08-partial-5,GEN08,Предупрежу о месте и времени возвращения,partial,partial,True
+GEN08-incorrect-5,GEN08,Пауэрбанк и телефон брать не надо,incorrect,incorrect,True
+GEN09-correct-5,GEN09,"Деньги не принимаются, помощь возможна сбором информации и обеспечением техникой",correct,correct,True
+GEN09-partial-5,GEN09,Можно собрать нужные сведения,partial,incorrect,False
+GEN09-incorrect-5,GEN09,Помочь можно только денежным переводом,incorrect,incorrect,True
+GEN10-correct-5,GEN10,Избегать объявлений с личными контактами: их могут использовать злоумышленники для обмана,correct,correct,True
+GEN10-partial-5,GEN10,Не размещать личный телефон,partial,partial,True
+GEN10-incorrect-5,GEN10,Передать номера любому желающему,incorrect,incorrect,True
+NAV01-correct-5,NAV01,"Фиксация пройденного трека, точек находок и выход на координаты",correct,correct,True
+NAV01-partial-5,NAV01,Запись трека и координаты,partial,partial,True
+NAV01-incorrect-5,NAV01,Навигатор не нужен,incorrect,incorrect,True
+NAV02-correct-5,NAV02,"Формат hddd.dddddd°, оба геодезических параметра WGS84",correct,partial,False
+NAV02-partial-5,NAV02,"Градусы и доли градусов, датум WGS84",partial,partial,True
+NAV02-incorrect-5,NAV02,Координаты только в километрах,incorrect,incorrect,True
+NAV03-correct-5,NAV03,"Режим записывать показывать, авто и нормальный интервал",correct,correct,True
+NAV03-partial-5,NAV03,Авто и нормальный интервал,partial,partial,True
+NAV03-incorrect-5,NAV03,Не включать путевой журнал,incorrect,incorrect,True
+NAV04-correct-5,NAV04,"Верх карты на север, полюс магнитный",correct,correct,True
+NAV04-partial-5,NAV04,Карта севером к верхнему краю,partial,partial,True
+NAV04-incorrect-5,NAV04,"Любая ориентация, север истинный",incorrect,incorrect,True
+NAV05-correct-5,NAV05,"Под небом включить, дождаться определения положения без знака вопроса, проверить заряд и сигнал спутников",correct,correct,True
+NAV05-partial-5,NAV05,Включить под открытым небом и ждать загрузки,partial,partial,True
+NAV05-incorrect-5,NAV05,Начать работу со знаком вопроса без проверки,incorrect,incorrect,True
+NAV06-correct-5,NAV06,"Очистить текущий трек, убедиться что штаб отмечен и при отсутствии отметить",correct,correct,True
+NAV06-partial-5,NAV06,Отметить штаб если не отмечен,partial,partial,True
+NAV06-incorrect-5,NAV06,Начать с прошлым треком без точки штаба,incorrect,incorrect,True
+NAV07-correct-5,NAV07,"Убрать белый указатель при наличии, поставить MARK, назвать, сохранить и проверить появление",correct,correct,True
+NAV07-partial-5,NAV07,"Убрать курсор и поставить точку, затем назвать",partial,incorrect,False
+NAV07-incorrect-5,NAV07,Ввести случайные координаты,incorrect,incorrect,True
+NAV08-correct-5,NAV08,"Через MARK открыть точку, вписать переданные координаты, при нужде переименовать и сохранить",correct,correct,True
+NAV08-partial-5,NAV08,Переименовать точку и сохранить,partial,partial,True
+NAV08-incorrect-5,NAV08,Оставить случайную точку без редактирования,incorrect,incorrect,True
+NAV09-correct-5,NAV09,Через менеджер точек с сортировкой по удалению определить азимут и дистанцию до ближайшей сеточной точки,correct,correct,True
+NAV09-partial-5,NAV09,Посмотреть азимут и расстояние до ближайшей точки сетки,partial,partial,True
+NAV09-incorrect-5,NAV09,Взять расстояние до самой дальней точки,incorrect,incorrect,True
+NAV10-correct-5,NAV10,"Не включать одновременно топо и спутник, отключить лишние карты, вывести сетку и задачу при наличии",correct,incorrect,False
+NAV10-partial-5,NAV10,Включить сетку и задачу,partial,incorrect,False
+NAV10-incorrect-5,NAV10,Включить одновременно топо и спутник и скрыть сетку,incorrect,incorrect,True
+MED01-correct-5,MED01,"Три проверки: стоять, идти, работать безопасно ли",correct,correct,True
+MED01-partial-5,MED01,Безопасно ли стоять и идти,partial,partial,True
+MED01-incorrect-5,MED01,Игнорировать опасность,incorrect,partial,False
+MED02-correct-5,MED02,"Первая описывает окружение, вторая состояние человека",correct,incorrect,False
+MED02-partial-5,MED02,Ситуация широкий план,partial,partial,True
+MED02-incorrect-5,MED02,Это названия оборудования,incorrect,incorrect,True
+MED03-correct-5,MED03,"Известное только что произошедшее событие, один больной не ЧС, можно вызвать скорую, время ожидания до часа",correct,correct,True
+MED03-partial-5,MED03,Один пострадавший и не ЧС,partial,partial,True
+MED03-incorrect-5,MED03,Условия отсутствуют,incorrect,incorrect,True
+MED04-correct-5,MED04,"Уровень сознания и внимания, способность двигаться и дрожь",correct,correct,True
+MED04-partial-5,MED04,Уровень сознания,partial,partial,True
+MED04-incorrect-5,MED04,Только пульс и давление,incorrect,incorrect,True
+MED05-correct-5,MED05,"Оценка как нормального, нарушенного или отсутствующего",correct,correct,True
+MED05-partial-5,MED05,Есть нарушение,partial,partial,True
+MED05-incorrect-5,MED05,Горячий теплый холодный,incorrect,incorrect,True
+MED06-correct-5,MED06,"В штаб передать координаты места, вызвать группу эвакуации",correct,correct,True
+MED06-partial-5,MED06,Передать координаты в штаб,partial,partial,True
+MED06-incorrect-5,MED06,Игнорировать штаб,incorrect,incorrect,True
+MED07-correct-5,MED07,"Медперчатки для всех работающих и смены носильщиков, при разрыве замена",correct,correct,True
+MED07-partial-5,MED07,При повреждении нужна замена,partial,partial,True
+MED07-incorrect-5,MED07,Использовать поврежденные перчатки без замены,incorrect,incorrect,True
+MED08-correct-5,MED08,"Один руководящий, прочие помогают и советуют организованно без ссор",correct,correct,True
+MED08-partial-5,MED08,Есть один старший,partial,partial,True
+MED08-incorrect-5,MED08,Действовать хаотично,incorrect,incorrect,True
+MED09-correct-5,MED09,"Перед уходом осмотр, все вещи и оборудование забрать, мусор не оставлять",correct,correct,True
+MED09-partial-5,MED09,Проверить площадку и забрать технику,partial,partial,True
+MED09-incorrect-5,MED09,Мусор и вещи оставить как есть,incorrect,partial,False
+MED10-correct-5,MED10,"Не перешагивать, обходить у ног, не передавать крупные или опасные вещи над человеком",correct,correct,True
+MED10-partial-5,MED10,Обходить с ног и не перешагивать,partial,partial,True
+MED10-incorrect-5,MED10,"Обходить не нужно, шагать через человека",incorrect,incorrect,True

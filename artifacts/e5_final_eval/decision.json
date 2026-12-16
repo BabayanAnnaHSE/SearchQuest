@@ -1,0 +1,60 @@
+{
+  "candidate_run_id": "74e230b4d764428d9b5ebbf34e76ab99",
+  "threshold": 0.75,
+  "results": [
+    {
+      "eval_set": "regression_v1",
+      "eval_hash": "307154f00cc7099f4b3912c7372074561d1abb2be9df8622038f37016ab1bfcd",
+      "eval_run_id": "02c8b7b9c59e46cc90f0bb7c100012d7",
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.6204906204906204,
+      "valid_count": 18,
+      "invalid_count": 2,
+      "invalid_passed": 2,
+      "critical_false_correct": 0,
+      "passed": false,
+      "checks": {
+        "macro_f1": false,
+        "invalid_input": true,
+        "critical_false_correct": true
+      }
+    },
+    {
+      "eval_set": "regression_v2",
+      "eval_hash": "b3aed080f277a218fac0e11a7e690aa9b7fa403f31c9a420cbb4dd9c3e5c9556",
+      "eval_run_id": "1dae1d76ef034648be6bf1435f95917e",
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8222222222222223,
+      "valid_count": 18,
+      "invalid_count": 2,
+      "invalid_passed": 2,
+      "critical_false_correct": 0,
+      "passed": true,
+      "checks": {
+        "macro_f1": true,
+        "invalid_input": true,
+        "critical_false_correct": true
+      }
+    },
+    {
+      "eval_set": "holdout_v3_synthetic",
+      "eval_hash": "8137747db545efbb52bc89b6acc8500b2e3abf382585677946268c0472bc0320",
+      "eval_run_id": "b28576cd9cdd49fba96790a30b1e9ed2",
+      "accuracy": 0.6555555555555556,
+      "macro_f1": 0.5555555555555555,
+      "valid_count": 90,
+      "invalid_count": 10,
+      "invalid_passed": 10,
+      "critical_false_correct": 0,
+      "passed": false,
+      "checks": {
+        "macro_f1": false,
+        "invalid_input": true,
+        "critical_false_correct": true
+      }
+    }
+  ],
+  "passed": false,
+  "expert_reviewed_v3": false,
+  "evaluation_only": true
+}
