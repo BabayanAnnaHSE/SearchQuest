@@ -256,7 +256,6 @@ def publish():
     """Только успешный gate разрешает изменить production-алиас."""
     from mlflow.tracking import MlflowClient
     from pipeline.validate import gate
-    from mlflow.exceptions import MlflowException
     report = read('gate.json')
     verify(report)
     threshold = float(config()['quality_gate']['min_macro_f1'])
@@ -277,17 +276,16 @@ def publish():
     version = client.get_model_version(NAME, selected['version'])
     if version.run_id != selected['run_id'] or version.tags.get('quality_gate') != 'PASS':
         raise SystemExit('PUBLISH BLOCKED: Registry mismatch')
-    try:
-        previous = client.get_model_version_by_alias(NAME, 'production').version
-    except MlflowException as exc:
-        if exc.error_code != 'RESOURCE_DOES_NOT_EXIST':
-            raise
-        previous = None
-    if previous != version.version:
-        client.set_registered_model_alias(NAME, 'production', version.version)
+    # MLflow 2.17.2 may return INVALID_PARAMETER_VALUE for an absent alias.
+    # Read the alias map instead; do not suppress genuine registry errors.
+    previous = client.get_registered_model(NAME).aliases.get('production')
+    previous = str(previous) if previous is not None else None
+    current = str(version.version)
+    if previous != current:
+        client.set_registered_model_alias(NAME, 'production', current)
     client.set_model_version_tag(NAME, version.version, 'release_status', 'promoted')
     # При повторе не теряем ссылку на предыдущий production.
-    if previous == version.version and (WORK / 'production.json').exists():
+    if previous == current and (WORK / 'production.json').exists():
         old = read('production.json')
         if old.get('version') == str(version.version):
             previous = old.get('previous_version')
