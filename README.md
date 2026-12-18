@@ -73,7 +73,7 @@ python -m pip check
 Copy-Item .env.example .env
 ```
 
-Репозиторий закрытый: нужен предоставленный автором доступ. Данные уже в Git, DVC remote для их получения не требуется. Веса `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` скачиваются автоматически при первом inference/обучении, версия закреплена в `app/embedding_features.py` (`REVISION`); формат safetensors, CPU. Не менять ревизию без новой проверки качества. `.env` не коммитить.
+Репозиторий публичный и доступен для клонирования без авторизации. Данные уже в Git, DVC remote для их получения не требуется. Веса `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` скачиваются автоматически при первом inference/обучении, версия закреплена в `app/embedding_features.py` (`REVISION`); формат safetensors, CPU. Не менять ревизию без новой проверки качества. `.env` не коммитить.
 
 ## 1. Воспроизведение DVC и локального MLflow (отдельный контур)
 
